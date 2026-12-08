@@ -11,7 +11,7 @@ updates:
     groups:
       batch:
         patterns:
-          - '*'
+          - "*"
     schedule:
       interval: monthly
   - package-ecosystem: docker
@@ -21,7 +21,7 @@ updates:
     groups:
       batch:
         patterns:
-          - '*'
+          - "*"
     schedule:
       interval: monthly
   - package-ecosystem: github-actions
@@ -31,6 +31,6 @@ updates:
     groups:
       batch:
         patterns:
-          - '*'
+          - "*"
     schedule:
       interval: monthly
